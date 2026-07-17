@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Academic Planner | Blaise Itoe Mukwelle</title>
+
+    <meta name="description"
+        content="Academic Planner for Blaise Itoe Mukwelle">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+
+<header>
+
+<nav class="navbar">
+
+<div class="logo">
+
+<h2>BIM</h2>
+
+</div>
+
+<div class="hamburger" id="hamburger">
+
+<i class="fas fa-bars"></i>
+
+</div>
+
+<ul class="nav-links" id="navLinks">
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="about.html">About</a></li>
+
+<li><a href="projects.html">Projects</a></li>
+
+<li><a href="planner.html" class="active">Planner</a></li>
+
+<li><a href="contact.html">Contact</a></li>
+
+</ul>
+
+<button id="darkModeBtn">
+
+<i class="fas fa-moon"></i>
+
+</button>
+
+</nav>
+
+</header>
+
+<!-- ================= MAIN ================= -->
+
+<main>
+
+<section class="planner">
+
+<h2 class="section-title">
+
+Academic Planner
+
+</h2>
+
+<p class="section-subtitle">
+
+Organize your assignments, coursework, and important academic deadlines.
+
+</p>
+
+<!-- Planner Inputs -->
+
+<div class="planner-input">
+
+<input
+type="text"
+id="courseInput"
+placeholder="Course (Example: COS 106)">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Assignment or Task">
+
+<input
+type="date"
+id="dateInput">
+
+<select id="priorityInput">
+
+<option value="High">
+
+High Priority
+
+</option>
+
+<option value="Medium" selected>
+
+Medium Priority
+
+</option>
+
+<option value="Low">
+
+Low Priority
+
+</option>
+
+</select>
+
+<button id="addTask">
+
+<i class="fas fa-plus"></i>
+
+Add Task
+
+</button>
+
+</div>
+
+<!-- Statistics -->
+
+<div class="task-stats">
+
+<div class="task-stat">
+
+<h3 id="totalTasks">
+
+0
+
+</h3>
+
+<p>
+
+Total Tasks
+
+</p>
+
+</div>
+
+<div class="task-stat">
+
+<h3 id="completedTasks">
+
+0
+
+</h3>
+
+<p>
+
+Completed
+
+</p>
+
+</div>
+
+</div>
+
+<!-- Task List -->
+
+<ul id="taskList">
+
+</ul>
+
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+<p>
+
+© <span id="year"></span>
+
+Blaise Itoe Mukwelle |
+
+MIVA Open University
+
+</p>
+
+</footer>
+
+<button id="topBtn">
+
+<i class="fas fa-arrow-up"></i>
+
+</button>
+
+<!-- Scripts -->
+
+<script src="js/main.js"></script>
+
+<script src="js/planner.js"></script>
+
+</body>
+
+</html>
